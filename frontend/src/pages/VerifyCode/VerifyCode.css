@@ -1,0 +1,377 @@
+.app.email {
+    padding-top:70px;
+}
+
+.login-page {
+
+
+    background: #FFF9F5;
+
+    display: flex;
+    justify-content: center;
+
+}
+
+.login-container {
+
+    width: 100%;
+    max-width: 360px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.back-button {
+    position: absolute;
+    top: -40px;
+    left: -10px;
+    background: none;
+    border:none;
+    cursor: pointer;
+}
+
+.login-logo{
+
+    margin:0;
+
+    font-weight:800;
+
+
+    line-height: 32px;
+
+    letter-spacing: 0px;
+
+    position:relative;
+
+    display: inline-block;
+
+    color:#5B4634;
+
+}
+
+.login-logo span{
+    margin-left:3px;
+    color:#FF7F9E;
+
+}
+
+.login-sakura {
+    width: 40px;
+}
+
+.login-subtitle {
+
+    margin-top: 5px;
+    font-size: 15px;
+    color: #6A5643;
+}
+
+.emailspeech-bubble{
+    position: relative;
+    width: 230px;
+}
+
+.emailspeech-bg{
+    position:absolute;
+
+    top:20px;
+    left:30px;
+
+    width:170px;
+
+    z-index:1;
+}
+
+.emailspeech-text{
+    position:absolute;
+
+    top:45px;
+    left:55px;
+    /* transform:translateX(-50%); */
+    z-index:2;
+    text-align:center;
+}
+
+.emailspeech-text p{
+    margin:4px 0;
+    color:#5B4536;
+    font-size:15px;
+    font-family: "dongdong";
+    line-height:1.3;
+}
+
+.email-mailbox{
+    position:absolute;
+    width:55px;
+    top: 180px;
+    left:-50px;
+}
+
+.email-letter{
+    position:absolute;
+    width:30px;
+    top: 140px;
+    right:0px;
+    transform: rotate(30deg);
+}
+
+.email-moko {
+    width: 180px;
+    margin-top: 130px;
+}
+
+.email-sakura {
+    position:absolute;
+    width:40px;
+    top: 110px;
+}
+
+.email-card{
+
+    width:100%;
+
+    background:#FFFFFF;
+
+    border-radius:20px;
+
+    padding:20px 20px;
+
+    box-sizing:border-box;
+
+    margin-top:-4px;
+
+    box-shadow:
+        0 10px 35px rgba(91,70,52,.08);
+
+    border:1px solid #F7ECE7;
+}
+
+.verify-desc {
+    text-align: center;
+    margin-bottom:10px;
+    font-size:12px;
+    color:#5B4536;
+}
+
+.verify-desc p {
+    margin-top:5px;
+}
+
+.verify-desc span {
+    font-size: 15px;
+    font-family: "pretendardbold";
+}
+
+
+.email-input:focus{
+
+    border-color:#FF7F9E;
+
+    box-shadow:0 0 0 4px rgba(255,127,158,.08);
+}
+
+.email-button{
+
+    margin-top:15px;
+
+    width:100%;
+    height:45px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background: #FF7F9E;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.2s;
+}
+
+.resend-button{
+    margin:auto;
+    display: block;
+    margin-top:15px;
+
+    border:none;
+    background:none;
+
+    color:#5B4634;
+
+    font-size:13px;
+
+    cursor:pointer;
+
+
+}
+
+
+
+.emaillogin-menu {
+    width:100%;
+    height:50px;
+    margin-top:20px;
+}
+
+
+.emailinfo-info{
+
+    width:100%;
+
+    background:#FFF7F3;
+
+    border:1px solid #FFE7E0;
+
+    border-radius:15px;
+
+    display:flex;
+    align-items:center;
+
+    padding:10px 0 10px 0px;
+
+    position:relative;
+
+    box-shadow:0 10px 30px rgba(140,90,40,.06);
+}
+
+.emailinfo-icon{
+
+    width: 30px;
+    height:28px;
+
+    border-radius:50%;
+
+    background:#FFE7EC;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    flex-shrink:0;
+
+    margin:0 15px;
+}
+
+.emailinfo-text{
+
+    flex:1;
+}
+
+.emailinfo-text p{
+
+    margin:0;
+
+    color:#6A5140;
+
+    font-size:13px;
+
+  line-height:1.45;
+}
+
+.imailinfo-sakura{
+
+    width:20px;
+
+    position:absolute;
+
+    right:70px;
+    bottom:10px;
+
+    opacity:.9;
+}
+
+
+.otp-wrapper{
+
+    position:relative;
+
+    display:flex;
+    justify-content:center;
+    gap:6px;
+}
+
+.otp-hidden-input{
+
+    position:absolute;
+
+    opacity:0;
+
+    pointer-events:none;
+}
+
+.otp-box{
+
+    width:52px;
+    height:44px;
+
+    border:2px solid #E5DDD8;
+
+    border-radius:10px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:25px;
+    font-weight:700;
+
+    color:#5B4634;
+
+    transition:.2s;
+}
+
+.otp-box.active{
+
+    border-color:#FF7F9E;
+
+    box-shadow:0 0 0 4px rgba(255,127,158,.08);
+}
+
+.timer{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:6px;
+
+    margin-top:13px;
+
+    color:#9B6C4A;
+
+    font-weight:700;
+
+    font-size:12px;
+}
+
+.timer.warning {
+    color: #ff9100;   /* 주황 */
+}
+
+.timer.warning svg {
+    color: #ff9100;
+}
+
+.timer.danger {
+    color: #fb0000;   /* 빨강 */
+    font-weight: 700;
+}
+
+.timer.danger svg {
+    color: #fb0000;
+}
+
+.timer.expired {
+    color: #FF5B5B;
+    font-weight: 700;
+}
+
+.timer.expired svg {
+    color: #FF5B5B;
+}

@@ -1,0 +1,35 @@
+.progress{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:12px;
+
+    margin:20px 0 20px;
+
+}
+
+.progress-item{
+
+    width:10px;
+
+    height:10px;
+
+    border-radius:999px;
+
+    background:#F4D9DF;
+
+    transition:.25s ease;
+
+}
+
+.progress-item.active{
+
+    width:28px;
+
+    background:#FF8BA8;
+
+}

@@ -1,0 +1,420 @@
+/* 헤더 */
+.practice-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.practice-header button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 44px;
+  height: 44px;
+
+  border: none;
+  border-radius: 14px;
+  background: #fffdfa;
+
+  color: #34473e;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.06);
+
+  cursor: pointer;
+}
+
+.practice-header h2 {
+  margin: 0;
+  font-size: 20px;
+  font-family: "nanumbold";
+  color: #34473e;
+}
+
+.practice-header span {
+  color: #397c58;
+  font-size: 14px;
+  font-family: "nanumbold";
+}
+
+/* 진행률 */
+.practice-progress {
+  display: flex;
+  gap: 6px;
+}
+
+.practice-progress-item {
+  flex: 1;
+  height: 7px;
+
+  border-radius: 20px;
+  background: #e2ebe4;
+
+  transition: background 0.25s ease;
+}
+
+.practice-progress-item.active {
+  background: #69aa85;
+}
+
+/* 모코 */
+.practice-character {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin: 25px 0 18px;
+}
+
+.practice-character img {
+  width: 150px;
+  object-fit: contain;
+}
+
+.practice-character-speech {
+  position: absolute;
+  top: 0;
+  right: 10px;
+
+  padding: 10px 15px;
+
+  border: 1.5px solid #b5d7c2;
+  border-radius: 20px;
+
+  background: #fffdfa;
+  color: #397c58;
+
+  font-size: 14px;
+  font-family: "nanumbold";
+}
+
+/* 대화 카드 */
+.practice-dialogue {
+  padding: 20px 18px;
+
+  border-radius: 24px;
+  border: 5px solid #ffffff;
+
+  background: #f0f6f0;
+
+  box-shadow: 0 4px 12px rgba(105, 170, 133, 0.09);
+
+  box-sizing: border-box;
+}
+
+/* 나의 차례 */
+.practice-dialogue.user {
+  background: #e5f1e8;
+  border-color: #ffffff;
+}
+
+.practice-dialogue-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  color: #397c58;
+  font-family: "nanumbold";
+}
+
+/* 차례 표시 */
+.practice-dialogue-header > span {
+  padding: 6px 12px;
+
+  border-radius: 12px;
+
+  background: #dcece1;
+  color: #397c58;
+
+  font-size: 12px;
+}
+
+.practice-dialogue.user .practice-dialogue-header > span {
+  background: #69aa85;
+  color: #ffffff;
+}
+
+/* 듣기 버튼 */
+.practice-dialogue-header button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 38px;
+  height: 38px;
+  padding: 0;
+
+  border: none;
+  border-radius: 50%;
+
+  background: #ffffff;
+  color: #69aa85;
+
+  box-shadow: 0 2px 5px rgba(74, 125, 86, 0.1);
+
+  cursor: pointer;
+}
+
+/* 일본어 문장 */
+.practice-dialogue h2 {
+  margin: 22px 0 10px;
+
+  font-size: 23px;
+  line-height: 1.6;
+
+  color: #253c30;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+/* 히라가나 */
+.practice-reading {
+  margin: 0 0 6px;
+
+  color: #657e6d;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* 로마자 */
+.practice-romanization {
+  margin: 0;
+
+  color: #397c58;
+  font-size: 13px;
+  text-align: center;
+}
+
+/* 한국어 번역 */
+.practice-translation {
+  margin-top: 18px;
+  padding-top: 15px;
+
+  border-top: 1px dashed #bfd8c6;
+
+  font-size: 15px;
+  color: #53685b;
+  text-align: center;
+}
+
+/* 안내 문구 */
+.practice-guide {
+  margin: 18px 0;
+
+  text-align: center;
+  font-size: 13px;
+  color: #74877b;
+  line-height: 1.6;
+}
+
+/* 하단 버튼 */
+.practice-actions {
+  display: flex;
+  gap: 10px;
+
+  margin-top: auto;
+  padding: 15px 0 20px;
+}
+
+/* 이전 버튼 */
+.practice-previous {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 54px;
+  height: 54px;
+
+  border: 3px solid #ffffff;
+  border-radius: 18px;
+
+  background: #fffdfa;
+  color: #397c58;
+
+  box-shadow: 0 3px 6px rgba(105, 170, 133, 0.08);
+
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+.practice-previous:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+/* 다음 버튼 */
+.practice-next {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  min-height: 54px;
+
+  border: 3px solid #ffffff;
+  border-radius: 18px;
+
+  background: #69aa85;
+  color: #ffffff;
+
+  font-family: "nanumbold";
+  font-size: 16px;
+
+  box-shadow: 0 4px 10px rgba(105, 170, 133, 0.16);
+
+  box-sizing: border-box;
+  cursor: pointer;
+
+  transition: transform 0.15s ease;
+}
+
+.practice-next:active {
+  transform: scale(0.98);
+}
+
+/* 완료 화면 */
+.practice-complete {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+
+  padding: 60px 0;
+
+  text-align: center;
+  color: #397c58;
+}
+
+.practice-complete img {
+  width: 160px;
+}
+
+.practice-complete h2 {
+  font-family: "nanumbold";
+}
+
+.practice-complete p {
+  color: #74877b;
+}
+
+.practice-complete .practice-next {
+  width: 100%;
+  margin-top: 24px;
+}
+
+/* 녹음 영역 */
+.practice-recording {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+
+  margin: 8px 0 15px;
+}
+
+/* 마이크 버튼 */
+.practice-mic {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 68px;
+  height: 68px;
+
+  border: 4px solid #ffffff;
+  border-radius: 50%;
+
+  background: #69aa85;
+  color: #ffffff;
+
+  box-shadow: 0 4px 12px rgba(105, 170, 133, 0.22);
+
+  box-sizing: border-box;
+  cursor: pointer;
+
+  transition: transform 0.15s ease;
+}
+
+.practice-mic:active {
+  transform: scale(0.95);
+}
+
+.practice-mic.recording {
+  background: #ed9292;
+  animation: micPulse 1.5s infinite;
+}
+
+.practice-mic:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+@keyframes micPulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(237, 146, 146, 0.3);
+  }
+
+  50% {
+    box-shadow: 0 0 0 12px rgba(237, 146, 146, 0.1);
+  }
+}
+
+.practice-recording > p {
+  margin: 0;
+  font-size: 13px;
+  color: #74877b;
+}
+
+/* 음성 인식 결과 */
+.practice-recognition-result {
+  width: 100%;
+  padding: 16px;
+
+  box-sizing: border-box;
+
+  border: 4px solid #ffffff;
+  border-radius: 20px;
+
+  background: #e5f1e8;
+
+  box-shadow: 0 3px 10px rgba(105, 170, 133, 0.08);
+
+  text-align: center;
+}
+
+.practice-recognition-result span {
+  font-size: 13px;
+  color: #74877b;
+}
+
+.practice-recognition-result h3 {
+  font-size: 19px;
+  color: #34473e;
+}
+
+.practice-recognition-result .correct {
+  color: #397c58;
+}
+
+.practice-recognition-result .retry,
+.practice-recording .practice-recognition-error {
+  color: #d77d7d;
+}
+
+.practice-recognition-result button {
+  padding: 10px 20px;
+
+  border: 2px solid #ffffff;
+  border-radius: 15px;
+
+  background: #d5e9db;
+  color: #397c58;
+
+  font-family: inherit;
+  cursor: pointer;
+}

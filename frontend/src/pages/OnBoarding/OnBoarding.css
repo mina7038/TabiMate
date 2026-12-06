@@ -1,0 +1,16 @@
+.onboarding-container {
+  width: 100%;
+  max-width: 390px;
+  min-height: 100vh;
+
+  margin: 0 auto;
+  padding: 24px 24px 40px;
+
+  display: flex;
+  flex-direction: column;
+
+  overflow-y: auto;
+
+  background: #FFF9F4;
+  box-sizing: border-box;
+}

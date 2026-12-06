@@ -1,0 +1,187 @@
+.category-title {
+    display: flex;
+    flex-direction:column;
+    align-items:center;
+    text-align: center;
+    color:#5B4634;
+}
+
+.category-title h2 {
+    font-family: "nanumbold";
+    font-size:26px;
+    line-height: 35px;
+    margin-top:-5px;
+    margin-bottom:5px;
+}
+
+.category-title span {
+    color:#FF8BA8;
+}
+.category-title p {
+    padding: 0px 30px 5px 30px;
+    font-size:12px;
+    border-bottom: 2px dashed #FFD3DE;
+}
+
+.mapmoko {
+    width:180px;
+    margin-top: -15px;
+}
+
+.category-notice{
+    
+    width:200px;
+
+    text-align: center;
+
+    margin:10px auto;
+
+    padding:7px 0px;
+
+    border-radius:999px;
+
+    background:linear-gradient(
+        90deg,
+        #FFF5F7 0%,
+        #FFECEF 100%
+    );
+
+    color:#5B4634;
+
+    font-size:9px;
+}
+
+.notice-icon{
+
+    font-size:18px;
+}
+
+.category-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(6,1fr);
+
+    gap:10px;
+
+    margin-top:20px;
+
+    color:#5B4634;
+
+}
+
+.category-card{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    height:110px;
+
+    border:2px solid #F4D9DF;
+
+    border-radius:20px;
+
+    cursor:pointer;
+
+    transition:.2s;
+
+    grid-column:span 2;
+
+}
+
+/* 네 번째 카드 */
+.category-card:nth-child(4){
+    grid-column:2 / span 2;
+}
+
+/* 다섯 번째 카드 */
+.category-card:nth-child(5){
+    grid-column:4 / span 2;
+}
+
+.category-card.active{
+
+    background:#FFF1F5;
+
+    border-color:#FF8BA8;
+
+}
+
+.category-icon img{
+    width:85px;
+}
+
+.category-name{
+    margin-top:0px;
+    font-size:11px;
+
+    font-family: "nanumbold";
+
+}
+
+.finish-button {
+    width:100%;
+
+    height:55px;
+
+    margin-top:20px;
+
+    border:none;
+
+    border-radius:16px;
+
+    background:#FF8BA8;
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+}
+
+.finish-button:disabled{
+
+    background:#F6C9D7;
+
+    color:#FFF7FA;
+
+    cursor:not-allowed;
+
+    box-shadow:none;
+
+    opacity:.9;
+
+}
+
+.check-badge{
+    position:absolute;
+    top:10px;
+    right:10px;
+
+    width:24px;
+    height:24px;
+
+    border-radius:50%;
+    background:#FF8BA8;
+    color:white;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.category-card{
+    position:relative;
+}
+
+.check-circle.cate{
+    width:20px;
+    height:20px;
+    top:7px;
+    left:7px;
+}

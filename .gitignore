@@ -141,3 +141,21 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# IDE
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+# Sensitive configuration
+application-local.properties
+application-local.yml
+application-local.yaml
+
+# Spring Boot
+.gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/

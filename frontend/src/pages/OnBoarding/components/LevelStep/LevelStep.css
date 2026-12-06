@@ -1,0 +1,168 @@
+.level-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:12px;
+
+    width:100%;
+
+    margin-top:10px;
+
+}
+
+.level-card{
+
+    display:flex;
+
+    gap:13px;
+
+    align-items:center;
+
+    padding:15px 15px 15px 20px;;
+
+    border:2px solid #F4D9DF;
+
+    border-radius:18px;
+
+    cursor:pointer;
+
+    transition:.2s;
+
+    position:relative;
+
+}
+
+.level-card.active{
+
+    background:#FFF1F5;
+
+    border-color:#FF8BA8;
+
+}
+
+.level-card h3{
+
+    margin-top:0;
+    margin-bottom:6px;
+    color:#5B4634;
+    font-family: "nanumbold";
+
+}
+
+.level-card p{
+
+    color:#8C7C6D;
+
+    font-size:14px;
+
+}
+
+.level-emoji img{
+    width:80px;
+
+}
+
+.level-moko {
+    display: flex;
+    align-items: center;   /* 세로 가운데 */
+    justify-content: center; /* 가운데 정렬(선택) */
+    gap: 10px;             /* 이미지와 글 사이 간격 */
+}
+
+.bookmoko {
+    width: 120px;
+    flex-shrink: 0;
+}
+
+.level-title {
+    margin: 0;
+    color:#5B4634;
+}
+
+.level-title h2 {
+    font-family: "nanumbold";
+    margin-bottom:10px;
+    font-size:23px;
+    line-height: 30px;
+}
+
+.level-title p {
+    font-size:14px;
+    font-weight: 700;
+    padding-bottom:5px;
+    border-bottom: 2px dashed #FFD3DE;
+}
+
+.level-title span {
+    color:#FF8BA8;
+}
+
+.levelnext-button {
+    width:100%;
+
+    height:55px;
+
+    margin-top:30px;
+
+    border:none;
+
+    border-radius:16px;
+
+    background:#FF8BA8;
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+}
+
+.level-content{
+    flex:1;
+}
+
+.check-circle{
+
+    position:absolute;
+
+    top:7px;
+
+    left:7px;
+
+    width:23px;
+
+    height:23px;
+
+    border-radius:50%;
+
+    background:#FF8BA8;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    box-shadow:0 3px 8px rgba(255,139,168,.25);
+
+}
+
+.arrow-icon{
+
+    margin-left:auto;
+
+    color:#FF8BA8;
+
+    transition:.2s;
+
+}
+
+.level-card.active .arrow-icon{
+
+    transform:translateX(4px);
+
+}

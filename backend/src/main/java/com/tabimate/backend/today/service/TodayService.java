@@ -1,42 +1,53 @@
 package com.tabimate.backend.today.service;
 
-import com.tabimate.backend.today.entity.TodayPhrase;
-import com.tabimate.backend.today.repository.TodayPhraseRepository;
+import com.tabimate.backend.sentence.dto.ExampleResponse;
+import com.tabimate.backend.sentence.entity.DailySentence;
+import com.tabimate.backend.sentence.entity.Sentence;
+import com.tabimate.backend.sentence.repository.SentenceRepository;
+import com.tabimate.backend.sentence.service.DailySentenceService;
 import com.tabimate.backend.today.dto.TodayResponse;
+import com.tabimate.backend.user.entity.User;
+import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
-
-import java.util.List;
-import java.util.Random;
+import org.springframework.transaction.annotation.Transactional;
 
 @Service
+@RequiredArgsConstructor
 public class TodayService {
 
-    private final TodayPhraseRepository repository;
+    private final DailySentenceService dailySentenceService;
+    private final SentenceRepository sentenceRepository;
 
-    public TodayService(TodayPhraseRepository repository) {
-        this.repository = repository;
-    }
+    @Transactional
+    public TodayResponse getTodayPhrase(User user) {
 
-    public TodayResponse getTodayPhrase() {
+        DailySentence today =
+                dailySentenceService.getTodaySentence(user);
 
-        List<TodayPhrase> phrases = repository.findAll();
+        Long sentenceId = today.getSentence().getId();
 
-        Random random = new Random();
-
-        TodayPhrase phrase =
-                phrases.get(random.nextInt(phrases.size()));
+        Sentence sentence = sentenceRepository
+                .findByIdWithExamples(sentenceId)
+                .orElseThrow(() ->
+                        new IllegalArgumentException(
+                                "오늘의 문장을 찾을 수 없습니다."
+                        )
+                );
 
         return new TodayResponse(
-                phrase.getId(),
-                phrase.getCategory(),
-                phrase.getLevel(),
-                phrase.getJapanese(),
-                phrase.getReading(),
-                phrase.getRomanization(),
-                phrase.getKorean(),
-                phrase.getExampleJapanese(),
-                phrase.getExampleKorean(),
-                phrase.isFavorite()
+                sentence.getId(),
+                sentence.getCategory().name(),
+                sentence.getLevel().name(),
+                sentence.getJapanese(),
+                sentence.getReading(),
+                sentence.getRomanization(),
+                sentence.getKorean(),
+                sentence.getExamples()
+                        .stream()
+                        .map(ExampleResponse::from)
+                        .toList(),
+                false,
+                today.isCompleted()
         );
     }
 }

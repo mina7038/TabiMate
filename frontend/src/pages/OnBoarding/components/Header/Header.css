@@ -1,0 +1,52 @@
+.onboarding-header{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    margin-top:40px;
+
+}
+
+.onboarding-logo{
+
+    position:relative;
+
+    font-size:40px;
+
+    color:#5B4634;
+    font-family: "dahyun";
+    margin:0;
+    line-height:50px;
+
+}
+
+.onboarding-logo span{
+
+    color:#FF8BA8;
+
+}
+
+.onboarding-sakura{
+
+    position:absolute;
+
+    top:0px;
+
+    right:-20px;
+
+    width:20px;
+
+}
+
+.onboarding-subtitle{
+
+    margin-top:0;
+
+    color:#9B8A7C;
+
+    font-size:15px;
+
+}

@@ -1,12 +1,7 @@
-import './App.css'
+import AppRouter from "./router/AppRouter";
 
 function App() {
-  return (
-    <div>
-      <h1>🌏 TabiMate</h1>
-      <p>여행을 더 편하게</p>
-    </div>
-  );
+    return <AppRouter />;
 }
 
-export default App
+export default App;

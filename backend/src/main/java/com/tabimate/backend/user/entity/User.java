@@ -1,9 +1,13 @@
 package com.tabimate.backend.user.entity;
 
+import com.tabimate.backend.common.entity.BaseEntity;
+import com.tabimate.backend.user.entity.enums.JapaneseLevel;
 import jakarta.persistence.*;
+import jakarta.validation.constraints.Size;
 import lombok.*;
 
-import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.List;
 
 @Entity
 @Table(name = "users")
@@ -11,19 +15,24 @@ import java.time.LocalDateTime;
 @NoArgsConstructor(access = AccessLevel.PROTECTED)
 @AllArgsConstructor
 @Builder
-public class User {
+public class User extends BaseEntity {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Column(nullable = false, unique = true)
+    @Column(unique = true)
     private String email;
 
-    @Column(nullable = false)
+    @Column
+    @Size(min = 2, max = 8)
     private String nickname;
 
     private String profileImage;
+
+    @Column(nullable = false)
+    @Builder.Default
+    private Boolean onboardingCompleted = false;
 
     @Enumerated(EnumType.STRING)
     @Column(nullable = false)
@@ -35,18 +44,30 @@ public class User {
     @Column(nullable = false)
     private Role role;
 
-    private LocalDateTime createdAt;
+    @OneToMany(
+            mappedBy = "user",
+            cascade = CascadeType.ALL,
+            orphanRemoval = true
+    )
 
-    private LocalDateTime updatedAt;
+    @Builder.Default
+    private List<UserInterest> interests = new ArrayList<>();
 
-    @PrePersist
-    public void onCreate() {
-        createdAt = LocalDateTime.now();
-        updatedAt = LocalDateTime.now();
+    @Enumerated(EnumType.STRING)
+    private JapaneseLevel level;
+
+    public void completeOnboarding(
+            String nickname,
+            JapaneseLevel level
+    ) {
+        this.nickname = nickname;
+        this.level = level;
+        this.onboardingCompleted = true;
     }
 
-    @PreUpdate
-    public void onUpdate() {
-        updatedAt = LocalDateTime.now();
+    public void addInterest(UserInterest interest) {
+        interests.add(interest);
+        interest.assignUser(this);
     }
+
 }

@@ -1,0 +1,67 @@
+.review-item {
+  position: relative;
+}
+
+.review-speak-button {
+  border: none;
+  cursor: pointer;
+  color: #7a61d6;
+  background: #efebfe;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.review-item {
+  position: relative;
+  padding-right: 116px;
+}
+
+.review-item-actions {
+  position: absolute;
+  top: 50%;
+  right: 18px;
+
+  transform: translateY(-50%);
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.review-favorite-button,
+.review-speak-button {
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+
+  cursor: pointer;
+}
+
+.review-favorite-button {
+  background: #fbf4f5;
+  color: #f58a9a;
+}
+
+.review-speak-button {
+  background: #f1edff;
+  color: #8869de;
+}
+
+.review-favorite-button:hover {
+  background: #ffe5eb;
+}
+
+.review-speak-button:hover {
+  background: #e9e2ff;
+}

@@ -1,0 +1,153 @@
+.bottom-nav {
+  position: fixed;
+  left: 50%;
+  bottom: 0;
+
+  width: 100%;
+  max-width: 390px;
+
+  transform: translateX(-50%);
+
+  /* padding 제거 */
+  padding: 0;
+
+  z-index: 1000;
+}
+
+.bottom-nav-inner {
+  min-height: calc(72px + env(safe-area-inset-bottom));
+
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+
+  padding-bottom: env(safe-area-inset-bottom);
+
+  background: rgba(255, 252, 246, 0.94);
+
+  border-top: 1px solid #f0e9e3;
+
+  /* 좌우 위만 둥글게 */
+  border-radius: 24px 24px 0 0;
+
+  box-shadow: 0 -6px 20px rgba(84, 65, 53, 0.06);
+
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+
+  overflow: hidden;
+  pointer-events: auto;
+}
+
+.bottom-nav-item {
+  flex: 1;
+  min-width: 0;
+  height: 68px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 4px;
+
+  text-decoration: none;
+  color: #aaa3a0;
+}
+
+.bottom-nav-icon {
+  width: 40px;
+  height: 34px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 14px;
+
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+.bottom-nav-label {
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1;
+
+  transition: color 0.2s ease, font-weight 0.2s ease;
+}
+
+.bottom-nav-item.active {
+  color: var(--nav-active-color);
+}
+
+.bottom-nav-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 0px;
+
+  padding: 7px 15px;
+  border-radius: 20px;
+
+  transition: all 0.2s ease;
+}
+
+.bottom-nav-content.active {
+  background: var(--nav-active-bg);
+  transform: translateY(-1px);
+}
+
+.bottom-nav-item.active .bottom-nav-label {
+  color: var(--nav-active-color);
+  font-weight: 700;
+}
+
+.bottom-nav-item:active .bottom-nav-icon {
+  transform: scale(0.92);
+}
+
+@media (min-width: 431px) {
+  .bottom-nav {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+.bottom-nav-icon-img {
+  width: 28px;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.2s ease;
+}
+
+.bottom-nav-item.active .bottom-nav-icon-img {
+  transform: scale(1.08);
+}
+
+/* 메뉴별 테마 색상 */
+.bottom-nav-item.pink {
+  --nav-active-bg: #ffe5ed;
+  --nav-active-color: #d96b8b;
+}
+
+.bottom-nav-item.blue {
+  --nav-active-bg: #e3eef9;
+  --nav-active-color: #5689bc;
+}
+
+.bottom-nav-item.green {
+  --nav-active-bg: #e4f2e7;
+  --nav-active-color: #307b58;
+}
+
+.bottom-nav-item.purple {
+  --nav-active-bg: #f3efff;
+  --nav-active-color: #6550a5;
+}
+
+.bottom-nav-item.beige {
+  --nav-active-bg: #f6e9da;
+  --nav-active-color: #aa8059;
+}
